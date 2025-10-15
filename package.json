@@ -1,5 +1,6 @@
 {
   "name": "todo",
+  "homepage": "https://Uday17933/github.io/To-do_list/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,7 +11,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "gh-pages": "^6.3.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "uuid": "^13.0.0"
